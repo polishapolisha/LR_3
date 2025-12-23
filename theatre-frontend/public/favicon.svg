@@ -1,0 +1,41 @@
+<svg
+  width="300"
+  height="260"
+  viewBox="0 0 300 260"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Graduation cap -->
+  <polygon points="150,20 60,60 150,100 240,60" fill="#111" />
+  <rect x="135" y="100" width="30" height="12" fill="#111" />
+  <line x1="240" y1="60" x2="240" y2="110" stroke="#C9A227" stroke-width="4" />
+  <circle cx="240" cy="115" r="5" fill="#C9A227" />
+
+  <!-- Left mask (tragedy) -->
+  <path
+    d="M80 120
+       Q60 170 80 210
+       Q120 235 140 210
+       Q150 170 140 120
+       Z"
+    fill="#111"
+  />
+  <circle cx="105" cy="155" r="6" fill="#fff" />
+  <circle cx="125" cy="155" r="6" fill="#fff" />
+  <path d="M105 185 Q115 175 125 185" stroke="#fff" stroke-width="3" fill="none" />
+
+  <!-- Right mask (comedy) -->
+  <path
+    d="M160 120
+       Q150 170 160 210
+       Q180 235 220 210
+       Q240 170 220 120
+       Z"
+    fill="#fff"
+    stroke="#111"
+    stroke-width="3"
+  />
+  <circle cx="185" cy="155" r="6" fill="#111" />
+  <circle cx="205" cy="155" r="6" fill="#111" />
+  <path d="M185 180 Q195 195 205 180" stroke="#111" stroke-width="3" fill="none" />
+
+</svg>
